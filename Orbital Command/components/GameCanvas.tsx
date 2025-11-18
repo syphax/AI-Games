@@ -23,7 +23,7 @@ const GameCanvas: React.FC<GameCanvasProps> = ({
   onCitiesUpdate
 }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const requestRef = useRef<number>();
+  const requestRef = useRef<number>(0);
   
   // Game State Refs (Mutable for performance loop)
   const scoreRef = useRef(0);

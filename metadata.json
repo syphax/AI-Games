@@ -1,5 +1,7 @@
 {
-  "name": "Orbital Command",
-  "description": "A retro-style missile defense game where you protect cities from incoming orbital bombardment. Features AI-generated mission briefings between waves.",
-  "requestFramePermissions": []
+  "status": "moved",
+  "location": "Orbital Command/metadata.json",
+  "requestFramePermissions": [],
+  "name": "",
+  "description": ""
 }
