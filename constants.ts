@@ -1,0 +1,27 @@
+export const COLORS = {
+  BACKGROUND: '#0f172a', // slate-900
+  CITY: '#3b82f6', // blue-500
+  CITY_DESTROYED: '#1e293b', // slate-800
+  SILO: '#22c55e', // green-500
+  SILO_EMPTY: '#94a3b8', // slate-400
+  ENEMY_MISSILE: '#ef4444', // red-500
+  ENEMY_TRAIL: '#7f1d1d', // red-900
+  PLAYER_MISSILE: '#eab308', // yellow-500
+  PLAYER_TRAIL: '#713f12', // yellow-900
+  EXPLOSION: '#f97316', // orange-500
+  TEXT: '#ffffff'
+};
+
+export const GAME_BALANCE = {
+  FPS: 60,
+  CITY_RADIUS: 20,
+  SILO_RADIUS: 25,
+  MISSILE_SPEED_BASE: 1.5,
+  PLAYER_MISSILE_SPEED: 12,
+  EXPLOSION_MAX_RADIUS: 40,
+  EXPLOSION_GROWTH_RATE: 0.8,
+  INITIAL_AMMO: 20,
+  SCORE_ENEMY_DESTROYED: 100,
+  SCORE_CITY_SAVED: 500,
+  SCORE_AMMO_UNUSED: 50
+};
